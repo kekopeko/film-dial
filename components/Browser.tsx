@@ -3,11 +3,14 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import recipesJson from '@/data/recipes.json';
-import { FILM_FAMILIES, FILMS } from '@/data/films';
+import { FILM_CODES, FILM_FAMILIES, FILMS, inkOn } from '@/data/films';
+import { SCENES } from '@/data/scenes';
 import { checkCompat, type Compat } from '@/lib/compat';
 import { dynamicRange, grain, whiteBalance } from '@/lib/format';
 import type { Recipe } from '@/lib/types';
+import { CameraButton } from './CameraPicker';
 import { usePrefs } from './Prefs';
+import { Preview } from './Preview';
 import { StarButton } from './StarButton';
 
 const RECIPES = recipesJson as Recipe[];
@@ -22,10 +25,7 @@ export function Browser() {
   const [favOnly, setFavOnly] = useState(false);
   const [showBlocked, setShowBlocked] = useState(false);
 
-  const checked = useMemo(
-    () => RECIPES.map((r) => ({ r, c: checkCompat(r, camera) })),
-    [camera],
-  );
+  const checked = useMemo(() => RECIPES.map((r) => ({ r, c: checkCompat(r, camera) })), [camera]);
 
   const fams = useMemo(() => {
     const usable = new Set(checked.filter((x) => x.c.status !== 'no').map((x) => x.r.film));
@@ -49,113 +49,120 @@ export function Browser() {
   const totalShootable = checked.filter((x) => x.c.status !== 'no').length;
 
   return (
-    <main className="browser">
-      <section className="intro" aria-live="polite">
-        <p className="intro-count">
-          <strong>{ready ? totalShootable : ' '}</strong>
-          <span> recipes work on the {camera.name}</span>
-        </p>
-      </section>
+    <>
+      <header className="lid">
+        <Link href="/" className="wordmark">Film Dial</Link>
+        <div className="spec-band">
+          <CameraButton />
+          <p className="spec-count" aria-live="polite">
+            <strong>{ready ? totalShootable : '   '}</strong>
+            <span>recipes it can shoot</span>
+          </p>
+        </div>
+      </header>
 
-      <div className="filters">
-        <label className="search">
-          <span className="visually-hidden">Search recipes</span>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-            <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
-            <path d="M15.5 15.5L20 20" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-          <input
-            type="search"
-            placeholder="Kodak Portra, Tri-X, a name…"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            enterKeyHint="search"
-            autoCapitalize="none"
-            autoCorrect="off"
-          />
-        </label>
+      <main className="browser">
+        <div className="filters">
+          <label className="search">
+            <span className="visually-hidden">Search recipes</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2" />
+              <path d="M15.5 15.5L20.5 20.5" stroke="currentColor" strokeWidth="2" />
+            </svg>
+            <input
+              type="search"
+              placeholder="Search Portra, Tri-X, a photographer"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              enterKeyHint="search"
+              autoCapitalize="none"
+              autoCorrect="off"
+            />
+          </label>
 
-        <div className="filter-row">
-          <div className="segmented" role="group" aria-label="Color or black and white">
-            {(['all', 'color', 'bw'] as Tone[]).map((t) => (
-              <button key={t} aria-pressed={tone === t} onClick={() => setTone(t)}>
-                {t === 'all' ? 'All' : t === 'color' ? 'Color' : 'B&W'}
+          <div className="filter-row">
+            <div className="segmented" role="group" aria-label="Color or black and white">
+              {(['all', 'color', 'bw'] as Tone[]).map((t) => (
+                <button key={t} aria-pressed={tone === t} onClick={() => setTone(t)}>
+                  {t === 'all' ? 'All' : t === 'color' ? 'Color' : 'B&W'}
+                </button>
+              ))}
+            </div>
+            <button className="toggle" aria-pressed={favOnly} onClick={() => setFavOnly((v) => !v)}>
+              Favorites{favorites.size ? ` ${favorites.size}` : ''}
+            </button>
+          </div>
+
+          <div className="tabs" role="group" aria-label="Film simulation">
+            {fams.map((f) => (
+              <button
+                key={f.id}
+                className="tab"
+                aria-pressed={family === f.id}
+                style={{ ['--film' as string]: f.color, ['--film-ink' as string]: inkOn(f.color) }}
+                onClick={() => setFamily((cur) => (cur === f.id ? null : f.id))}
+              >
+                {f.name}
               </button>
             ))}
           </div>
-          <button className="toggle" aria-pressed={favOnly} onClick={() => setFavOnly((v) => !v)}>
-            Favorites{favorites.size ? ` (${favorites.size})` : ''}
-          </button>
         </div>
 
-        <div className="chips" role="group" aria-label="Film simulation">
-          {fams.map((f) => (
-            <button
-              key={f.id}
-              className="chip"
-              aria-pressed={family === f.id}
-              onClick={() => setFamily((cur) => (cur === f.id ? null : f.id))}
-            >
-              <span className="chip-swatch" style={{ background: f.color }} aria-hidden="true" />
-              {f.name}
-            </button>
+        {shootable.length === 0 && (
+          <div className="empty">
+            {favOnly && favorites.size === 0 ? (
+              <p>No favorites yet. Tap the star on a recipe to keep it here.</p>
+            ) : (
+              <p>Nothing matches on the {camera.name}. Clear the search or pick another film simulation.</p>
+            )}
+          </div>
+        )}
+
+        <ul className="shelf">
+          {shootable.map(({ r, c }) => (
+            <BoxRow key={r.slug} r={r} c={c} />
           ))}
-        </div>
-      </div>
+        </ul>
 
-      {shootable.length === 0 && (
-        <div className="empty">
-          {favOnly && favorites.size === 0 ? (
-            <p>No favorites yet. Tap the star on a recipe to keep it here.</p>
-          ) : (
-            <p>No recipes match these filters on the {camera.name}. Clear the search or pick another film simulation.</p>
-          )}
-        </div>
-      )}
-
-      <ul className="recipe-list">
-        {shootable.map(({ r, c }) => (
-          <RecipeRow key={r.slug} r={r} c={c} />
-        ))}
-      </ul>
-
-      {blocked.length > 0 && (
-        <div className="blocked">
-          <button className="text-button" onClick={() => setShowBlocked((v) => !v)} aria-expanded={showBlocked}>
-            {showBlocked ? 'Hide' : 'Show'} {blocked.length} recipes the {camera.name} can&rsquo;t shoot
-          </button>
-          {showBlocked && (
-            <ul className="recipe-list recipe-list-blocked">
-              {blocked.map(({ r, c }) => (
-                <RecipeRow key={r.slug} r={r} c={c} />
-              ))}
-            </ul>
-          )}
-        </div>
-      )}
-    </main>
+        {blocked.length > 0 && (
+          <div className="blocked">
+            <button className="text-button" onClick={() => setShowBlocked((v) => !v)} aria-expanded={showBlocked}>
+              {showBlocked ? 'Hide' : 'Show'} {blocked.length} recipes the {camera.name} can&rsquo;t shoot
+            </button>
+            {showBlocked && (
+              <ul className="shelf shelf-blocked">
+                {blocked.map(({ r, c }) => (
+                  <BoxRow key={r.slug} r={r} c={c} />
+                ))}
+              </ul>
+            )}
+          </div>
+        )}
+      </main>
+    </>
   );
 }
 
-function RecipeRow({ r, c }: { r: Recipe; c: Compat }) {
+function BoxRow({ r, c }: { r: Recipe; c: Compat }) {
   const film = FILMS[r.film];
   return (
-    <li className={`recipe-row status-${c.status}`}>
-      <Link href={`/recipe/${r.slug}`} className="recipe-link">
-        <span className="flap" style={{ background: film.color }} aria-hidden="true" />
-        <span className="recipe-main">
-          <span className="recipe-name">{r.name}</span>
-          <span className="recipe-meta">
-            {film.name} <span className="sep">/</span> {r.creator}
-          </span>
-          <span className="recipe-quick">
-            {dynamicRange(r.dynamicRange)}, {whiteBalance(r.whiteBalance)}, Grain {grain(r).toLowerCase()}
-          </span>
-          {c.status === 'tweak' && <span className="badge badge-tweak">Needs a small tweak</span>}
-          {c.status === 'no' && <span className="badge badge-no">{c.blockers[0]}</span>}
+    <li className={`box-row status-${c.status}`} style={{ ['--film' as string]: film.color, ['--film-ink' as string]: inkOn(film.color) }}>
+      <div className="box-face">
+        <span className="box-code" aria-hidden="true">{FILM_CODES[r.film]}</span>
+        <StarButton slug={r.slug} name={r.name} className="star star-face" />
+      </div>
+      <Link href={`/recipe/${r.slug}`} className="box-side">
+        <span className="box-row-name">{r.name}</span>
+        <span className="box-row-by">{film.name}, by {r.creator}</span>
+        <span className="box-row-spec">
+          {dynamicRange(r.dynamicRange)} / {whiteBalance(r.whiteBalance)} / Grain {grain(r).toLowerCase()}
         </span>
+        {c.status === 'tweak' && <span className="note note-tweak">Needs a small tweak</span>}
+        {c.status === 'no' && <span className="note note-no">{c.blockers[0]}</span>}
       </Link>
-      <StarButton slug={r.slug} name={r.name} />
+      <Link href={`/recipe/${r.slug}`} className="mount" tabIndex={-1} aria-hidden="true">
+        <Preview recipe={r} scene={SCENES[0]} width={180} className="mount-img" label="" />
+      </Link>
     </li>
   );
 }

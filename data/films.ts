@@ -24,6 +24,25 @@ export const FILMS: Record<FilmId, { name: string; color: string; bw?: boolean }
   sepia: { name: 'Sepia', color: '#9b7a4d', bw: true },
 };
 
+/** Two-letter codes printed on the box face, like the code on a film canister. */
+export const FILM_CODES: Record<FilmId, string> = {
+  provia: 'PV', velvia: 'VV', astia: 'AS', 'classic-chrome': 'CC', 'pro-neg-hi': 'NH', 'pro-neg-std': 'NS',
+  'classic-neg': 'CN', eterna: 'ET', 'eterna-bleach': 'EB', 'nostalgic-neg': 'NN', 'reala-ace': 'RA',
+  acros: 'AC', 'acros-ye': 'AC', 'acros-r': 'AC', 'acros-g': 'AC',
+  monochrome: 'MO', 'monochrome-ye': 'MO', 'monochrome-r': 'MO', 'monochrome-g': 'MO', sepia: 'SP',
+};
+
+/** Black or white, whichever reads better on a film color. */
+export function inkOn(hex: string) {
+  const n = parseInt(hex.slice(1), 16);
+  const ch = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => {
+    const c = v / 255;
+    return c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+  });
+  const L = 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+  return (1.05) / (L + 0.05) >= (L + 0.05) / 0.05 ? '#ffffff' : '#000000';
+}
+
 /** Families used for the filter chips, so the four Acros variants count as one look. */
 export const FILM_FAMILIES: { id: string; name: string; color: string; members: FilmId[] }[] = [
   { id: 'classic-chrome', name: 'Classic Chrome', color: FILMS['classic-chrome'].color, members: ['classic-chrome'] },
