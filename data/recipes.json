@@ -1,0 +1,5942 @@
+[
+ {
+  "id": "ofr-44",
+  "slug": "acros-derek-clark-44",
+  "name": "Acros",
+  "creator": "Derek Clark",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-g",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-47",
+  "slug": "acros-eric-manten-47",
+  "name": "Acros",
+  "creator": "Eric Manten",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-75",
+  "slug": "acros-john-peltier-75",
+  "name": "Acros",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-92",
+  "slug": "acros-michael-tam-92",
+  "name": "Acros",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-102",
+  "slug": "acros-nz-digital-102",
+  "name": "Acros",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-ye",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-116",
+  "slug": "acros-patrick-la-roque-116",
+  "name": "Acros",
+  "creator": "Patrick La Roque",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-123",
+  "slug": "acros-ritchie-roesch-123",
+  "name": "Acros",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-189",
+  "slug": "acros-sebastian-schlueter-189",
+  "name": "Acros",
+  "creator": "Sebastian Schlueter",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-g",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-68",
+  "slug": "acros-1r-jamie-chance-68",
+  "name": "Acros 1R",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-69",
+  "slug": "acros-2-jamie-chance-69",
+  "name": "Acros 2",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-124",
+  "slug": "acros-agfa-apx-400-ritchie-roesch-124",
+  "name": "Acros Agfa APX 400",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": -2,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-109",
+  "slug": "acros-ellen-mark-peter-evans-109",
+  "name": "Acros Ellen Mark",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-ye",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 2,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-125",
+  "slug": "acros-push-process-ritchie-roesch-125",
+  "name": "Acros Push Process",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-7",
+  "slug": "acros-red-deep-mark-g-adams-7",
+  "name": "Acros Red Deep",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 4,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-8",
+  "slug": "acros-red-faded-mark-g-adams-8",
+  "name": "Acros Red Faded",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 3,
+  "shadow": -2,
+  "color": 0,
+  "sharpness": 4,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-40",
+  "slug": "acros-street-photography-broketographers-40",
+  "name": "Acros Street Photography",
+  "creator": "Broketographers",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-41",
+  "slug": "acros-travel-broketographers-41",
+  "name": "Acros Travel",
+  "creator": "Broketographers",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-190",
+  "slug": "across-veijo-matikainen-190",
+  "name": "Across",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-126",
+  "slug": "aged-color-ritchie-roesch-126",
+  "name": "Aged Color",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 5,
+   "blue": -3
+  },
+  "dynamicRange": "DR400",
+  "highlight": 2,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-127",
+  "slug": "agfa-optima-ritchie-roesch-127",
+  "name": "Agfa Optima",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -1,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-128",
+  "slug": "agfa-scala-ritchie-roesch-128",
+  "name": "Agfa Scala",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-9",
+  "slug": "agfa-ultra-colour-mark-g-adams-9",
+  "name": "Agfa Ultra Colour",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 4500,
+   "red": 5,
+   "blue": 2
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": 2,
+  "color": 4,
+  "sharpness": 2,
+  "noiseReduction": 2,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-129",
+  "slug": "agfacolor-vintage-ritchie-roesch-129",
+  "name": "Agfacolor Vintage",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -3,
+   "blue": -4
+  },
+  "dynamicRange": "auto",
+  "highlight": 2,
+  "shadow": 1,
+  "color": -4,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-130",
+  "slug": "analog-color-ritchie-roesch-130",
+  "name": "Analog Color",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": -3,
+   "blue": 1
+  },
+  "dynamicRange": "DR200",
+  "highlight": 3,
+  "shadow": 0,
+  "color": -1,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-93",
+  "slug": "astia-michael-tam-93",
+  "name": "Astia",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": 0
+  },
+  "dynamicRange": "drp-weak",
+  "highlight": 0,
+  "shadow": 0,
+  "color": -4,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-131",
+  "slug": "astia-ritchie-roesch-131",
+  "name": "Astia",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": -2,
+  "color": 1,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-191",
+  "slug": "astia-veijo-matikainen-191",
+  "name": "Astia",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": -1,
+  "color": -1,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-192",
+  "slug": "astia-fujipro-color-cast-veijo-matikainen-192",
+  "name": "Astia Fujipro Color Cast",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -2,
+   "blue": -3
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": -1,
+  "color": -2,
+  "sharpness": -2,
+  "noiseReduction": 4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-70",
+  "slug": "astia-travel-jamie-chance-70",
+  "name": "Astia Travel",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-50",
+  "slug": "balan-colour-gajan-balan-50",
+  "name": "Balan Colour",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": -1,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-51",
+  "slug": "big-softy-gajan-balan-51",
+  "name": "Big Softy",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 0,
+  "color": -2,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-22",
+  "slug": "black-white-infrared-ritchie-roesch-22",
+  "name": "Black & White Infrared",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 2750,
+   "red": -5,
+   "blue": 9
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 5,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-49",
+  "slug": "bleach-bypass-elio-rivero-49",
+  "name": "Bleach Bypass",
+  "creator": "Elio Rivero",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 4,
+  "color": -4,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-23",
+  "slug": "bleach-bypass-ritchie-roesch-23",
+  "name": "Bleach Bypass",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": -1,
+   "blue": 1
+  },
+  "dynamicRange": "DR100",
+  "highlight": 2,
+  "shadow": 4,
+  "color": -4,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": 3,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-132",
+  "slug": "bleach-bypass-1-2-ritchie-roesch-132",
+  "name": "Bleach Bypass 1/2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -1,
+   "blue": 3
+  },
+  "dynamicRange": "DR200",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-133",
+  "slug": "bleach-bypass-2-2-ritchie-roesch-133",
+  "name": "Bleach Bypass 2/2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -1,
+   "blue": 3
+  },
+  "dynamicRange": "DR200",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-76",
+  "slug": "bright-landscape-john-peltier-76",
+  "name": "Bright Landscape",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 5000,
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 1,
+  "color": 2,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-63",
+  "slug": "bw-helen-fennell-63",
+  "name": "BW",
+  "creator": "Helen Fennell",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-52",
+  "slug": "bw-hard-gajan-balan-52",
+  "name": "BW Hard",
+  "creator": "Gajan Balan",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-53",
+  "slug": "chrome-gajan-balan-53",
+  "name": "Chrome",
+  "creator": "Gajan Balan",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-54",
+  "slug": "chrome-colour-gajan-balan-54",
+  "name": "Chrome Colour",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-110",
+  "slug": "chrome-eggleston-peter-evans-110",
+  "name": "Chrome Eggleston",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 2,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-77",
+  "slug": "chrome-travel-john-peltier-77",
+  "name": "Chrome Travel",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-71",
+  "slug": "chrome-urban-jamie-chance-71",
+  "name": "Chrome Urban",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 2,
+  "color": 3,
+  "sharpness": 3,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-24",
+  "slug": "cine-teal-iii-ritchie-roesch-24",
+  "name": "Cine Teal (III)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 4500,
+   "red": 2,
+   "blue": -8
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": 3,
+  "color": -3,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-25",
+  "slug": "cine-teal-iv-ritchie-roesch-25",
+  "name": "Cine Teal (IV)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "weak",
+   "size": "large"
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 4550,
+   "red": 1,
+   "blue": -9
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": 4,
+  "color": -1,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": -5,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-134",
+  "slug": "cinestill-800t-ritchie-roesch-134",
+  "name": "CineStill 800T",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 3200,
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 3,
+  "shadow": 1,
+  "color": -1,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-94",
+  "slug": "classic-chrome-michael-tam-94",
+  "name": "Classic Chrome",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "drp-strong",
+  "highlight": 0,
+  "shadow": 0,
+  "color": -1,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-103",
+  "slug": "classic-chrome-nz-digital-103",
+  "name": "Classic Chrome",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": -2,
+  "color": 1,
+  "sharpness": -1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-135",
+  "slug": "classic-chrome-ritchie-roesch-135",
+  "name": "Classic Chrome",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": -1
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 1,
+  "color": 2,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-193",
+  "slug": "classic-chrome-veijo-matikainen-193",
+  "name": "Classic Chrome",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -1
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": -2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-10",
+  "slug": "classic-chrome-contrast-mark-g-adams-10",
+  "name": "Classic Chrome Contrast",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 4,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-11",
+  "slug": "classic-chrome-faded-mark-g-adams-11",
+  "name": "Classic Chrome Faded",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": -2,
+  "color": -4,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-45",
+  "slug": "classic-chrome-i-derek-clark-45",
+  "name": "Classic Chrome I",
+  "creator": "Derek Clark",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-46",
+  "slug": "classic-chrome-ii-derek-clark-46",
+  "name": "Classic Chrome II",
+  "creator": "Derek Clark",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 3,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-194",
+  "slug": "classic-contrast-veijo-matikainen-194",
+  "name": "Classic Contrast",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-r",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 2,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-117",
+  "slug": "classic-neg-patrick-la-roque-117",
+  "name": "Classic Neg",
+  "creator": "Patrick La Roque",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": -2,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-26",
+  "slug": "classic-neg-film-ritchie-roesch-26",
+  "name": "Classic Neg Film",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "weak",
+   "size": "large"
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 4,
+   "blue": -4
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 0,
+  "color": 3,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 2,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-136",
+  "slug": "classic-negative-iii-ritchie-roesch-136",
+  "name": "Classic Negative (III)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 6700,
+   "red": -2,
+   "blue": 7
+  },
+  "dynamicRange": "DR400",
+  "highlight": 3,
+  "shadow": 2,
+  "color": -3,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-137",
+  "slug": "classic-negative-iv-ritchie-roesch-137",
+  "name": "Classic Negative (IV)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "fluorescent-1",
+   "red": -2,
+   "blue": 4
+  },
+  "dynamicRange": "DR400",
+  "highlight": 2,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-138",
+  "slug": "classic-slide-ritchie-roesch-138",
+  "name": "Classic Slide",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": -2,
+   "blue": 3
+  },
+  "dynamicRange": "DR400",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-55",
+  "slug": "classy-chrome-gajan-balan-55",
+  "name": "Classy Chrome",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": -1,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-56",
+  "slug": "classy-neg-gajan-balan-56",
+  "name": "Classy Neg",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": -2,
+  "shadow": -2,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-89",
+  "slug": "color-iii-luis-costa-89",
+  "name": "Color (III)",
+  "creator": "Luis Costa",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 4,
+   "blue": -5
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-90",
+  "slug": "color-iv-luis-costa-90",
+  "name": "Color (IV)",
+  "creator": "Luis Costa",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 4,
+   "blue": -4
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 0,
+  "color": 3,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-57",
+  "slug": "colour-gajan-balan-57",
+  "name": "Colour",
+  "creator": "Gajan Balan",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": 2,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-12",
+  "slug": "colour-chrome-mark-g-adams-12",
+  "name": "Colour Chrome",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": -1,
+  "color": 4,
+  "sharpness": 4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-48",
+  "slug": "cross-process-eric-manten-48",
+  "name": "Cross Process",
+  "creator": "Eric Manten",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -3,
+   "blue": -8
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-139",
+  "slug": "cross-process-iii-ritchie-roesch-139",
+  "name": "Cross Process (III)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -3,
+   "blue": -8
+  },
+  "dynamicRange": "DR200",
+  "highlight": 2,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-140",
+  "slug": "cross-process-iv-ritchie-roesch-140",
+  "name": "Cross Process (IV)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 7700,
+   "red": -8,
+   "blue": -3
+  },
+  "dynamicRange": "DR400",
+  "highlight": 4,
+  "shadow": -1,
+  "color": 3,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-141",
+  "slug": "cyanotype-ritchie-roesch-141",
+  "name": "Cyanotype",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -9,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": 3,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-82",
+  "slug": "day-kevin-mullins-82",
+  "name": "Day",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-5",
+  "slug": "docu-classic-chrome-john-peltier-5",
+  "name": "Docu Classic Chrome",
+  "creator": "John Peltier",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": "large"
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 2,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-6",
+  "slug": "docu-classic-neg-john-peltier-6",
+  "name": "Docu Classic Neg",
+  "creator": "John Peltier",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "weak",
+   "size": "large"
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 0,
+  "color": -1,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 2,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-195",
+  "slug": "double-a-veijo-matikainen-195",
+  "name": "Double A",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": -1,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-142",
+  "slug": "dramatic-classic-chrome-ritchie-roesch-142",
+  "name": "Dramatic Classic Chrome",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -1,
+   "blue": 1
+  },
+  "dynamicRange": "auto",
+  "highlight": 3,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-143",
+  "slug": "dramatic-monochrome-ritchie-roesch-143",
+  "name": "Dramatic Monochrome",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "monochrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 3,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-144",
+  "slug": "ektachrome-100sw-ritchie-roesch-144",
+  "name": "Ektachrome 100SW",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 3,
+   "blue": -4
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-104",
+  "slug": "ektar-100-nz-digital-104",
+  "name": "Ektar 100",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 1,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-145",
+  "slug": "elite-chrome-200-color-fade-ritchie-roesch-145",
+  "name": "Elite Chrome 200 Color Fade",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 8300,
+   "red": 4,
+   "blue": 8
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": -4,
+  "noiseReduction": 2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-95",
+  "slug": "eterna-michael-tam-95",
+  "name": "Eterna",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": -1
+  },
+  "dynamicRange": "DR400",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-196",
+  "slug": "eterna-veijo-matikainen-196",
+  "name": "Eterna",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -1
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 3,
+  "color": 3,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-146",
+  "slug": "eterna-iii-ritchie-roesch-146",
+  "name": "Eterna (III)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": 2
+  },
+  "dynamicRange": "DR400",
+  "highlight": -2,
+  "shadow": -1,
+  "color": -4,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-147",
+  "slug": "eterna-iv-ritchie-roesch-147",
+  "name": "Eterna (IV)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 5,
+   "blue": -6
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 4,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-148",
+  "slug": "eterna-expired-ritchie-roesch-148",
+  "name": "Eterna Expired",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 5,
+   "blue": 5
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 4,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-149",
+  "slug": "eterna-low-contrast-ritchie-roesch-149",
+  "name": "Eterna Low Contrast",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 5900,
+   "red": -3,
+   "blue": 3
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": -1,
+  "color": 4,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-150",
+  "slug": "faded-color-ritchie-roesch-150",
+  "name": "Faded Color",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 4,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-151",
+  "slug": "faded-color-vintage-1-2-ritchie-roesch-151",
+  "name": "Faded Color Vintage 1/2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -5,
+   "blue": 5
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-152",
+  "slug": "faded-color-vintage-2-2-ritchie-roesch-152",
+  "name": "Faded Color Vintage 2/2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -5,
+   "blue": 5
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-153",
+  "slug": "faded-monochrome-ritchie-roesch-153",
+  "name": "Faded Monochrome",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-78",
+  "slug": "flat-landscape-john-peltier-78",
+  "name": "Flat Landscape",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 5300,
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 0,
+  "color": -1,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-66",
+  "slug": "fuji-acros-hendrik-hazeu-66",
+  "name": "Fuji Acros",
+  "creator": "Hendrik Hazeu",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-67",
+  "slug": "fuji-acros-grain-like-hendrik-hazeu-67",
+  "name": "Fuji Acros Grain Like",
+  "creator": "Hendrik Hazeu",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-105",
+  "slug": "fuji-superia-800-nz-digital-105",
+  "name": "Fuji Superia 800",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 1,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-13",
+  "slug": "fujichrome-r100-mark-g-adams-13",
+  "name": "Fujichrome R100",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -3,
+   "blue": 4
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": -2,
+  "color": 2,
+  "sharpness": 4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-154",
+  "slug": "fujichrome-sensia-100-ritchie-roesch-154",
+  "name": "Fujichrome Sensia 100",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "fluorescent-2",
+   "red": -1,
+   "blue": -3
+  },
+  "dynamicRange": "DR400",
+  "highlight": 0,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-155",
+  "slug": "fujicolor-100-industrial-ritchie-roesch-155",
+  "name": "Fujicolor 100 Industrial",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 3200,
+   "red": 8,
+   "blue": -8
+  },
+  "dynamicRange": "DR400",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 1,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-156",
+  "slug": "fujicolor-pro-400h-ritchie-roesch-156",
+  "name": "Fujicolor Pro 400H",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": 1
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-157",
+  "slug": "fujicolor-pro-400h-overexposed-ritchie-roesch-157",
+  "name": "Fujicolor Pro 400H OverExposed",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": 2
+  },
+  "dynamicRange": "DR400",
+  "highlight": -2,
+  "shadow": 4,
+  "color": 1,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-19",
+  "slug": "fujicolor-reala-100-piotr-skrzypek-19",
+  "name": "Fujicolor Reala 100",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": -2
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-27",
+  "slug": "fujicolor-reala-100-ritchie-roesch-27",
+  "name": "Fujicolor Reala 100",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": -1,
+  "color": 0,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": -3,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-28",
+  "slug": "fujicolor-superia-100-ritchie-roesch-28",
+  "name": "Fujicolor Superia 100",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 0,
+   "blue": -1
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": -2,
+  "color": 1,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": -2,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-29",
+  "slug": "fujicolor-superia-1600-ritchie-roesch-29",
+  "name": "Fujicolor Superia 1600",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 3,
+   "blue": 1
+  },
+  "dynamicRange": "DR400",
+  "highlight": 0,
+  "shadow": 2,
+  "color": -3,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": -4,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-30",
+  "slug": "fujicolor-superia-800-ritchie-roesch-30",
+  "name": "Fujicolor Superia 800",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-neg",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": -1,
+   "blue": -3
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": 1,
+  "color": -1,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": -4,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-158",
+  "slug": "fujicolor-superia-800-ritchie-roesch-158",
+  "name": "Fujicolor Superia 800",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -2,
+   "blue": -3
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-118",
+  "slug": "fujifilm-superia-100-piotr-skrzypek-118",
+  "name": "Fujifilm Superia 100",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "underwater",
+   "red": -1,
+   "blue": -3
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": -2,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-42",
+  "slug": "goto-bw-broketographers-42",
+  "name": "Goto BW",
+  "creator": "Broketographers",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-g",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-79",
+  "slug": "hard-portrait-john-peltier-79",
+  "name": "Hard Portrait",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": 0,
+  "color": -4,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-38",
+  "slug": "ilford-delta-3200-best-light-photo-38",
+  "name": "Ilford Delta 3200",
+  "creator": "Best Light Photo",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-g",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-106",
+  "slug": "ilford-hp-5-nz-digital-106",
+  "name": "Ilford HP-5",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-g",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 2,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-159",
+  "slug": "ilford-hp-5-ritchie-roesch-159",
+  "name": "Ilford HP-5+",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-160",
+  "slug": "ilford-hp-5-push-process-ritchie-roesch-160",
+  "name": "Ilford HP-5+ Push Process",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-161",
+  "slug": "jeff-davenport-night-ritchie-roesch-161",
+  "name": "Jeff Davenport Night",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 2650,
+   "red": -1,
+   "blue": 4
+  },
+  "dynamicRange": "DR400",
+  "highlight": 1,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-197",
+  "slug": "k14-veijo-matikainen-197",
+  "name": "K14",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -2
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 0,
+  "color": -4,
+  "sharpness": 3,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-162",
+  "slug": "kodachrome-64-ritchie-roesch-162",
+  "name": "Kodachrome 64",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 2,
+   "blue": -5
+  },
+  "dynamicRange": "DR400",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-31",
+  "slug": "kodachrome-64-new-ritchie-roesch-31",
+  "name": "Kodachrome 64 (New)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 2,
+   "blue": -5
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 3,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-163",
+  "slug": "kodachrome-64-v2-ritchie-roesch-163",
+  "name": "Kodachrome 64 V2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 2,
+   "blue": -5
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-14",
+  "slug": "kodachrome-faded-mark-g-adams-14",
+  "name": "Kodachrome Faded",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 4,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": 2,
+  "shadow": -2,
+  "color": -4,
+  "sharpness": 4,
+  "noiseReduction": 4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-164",
+  "slug": "kodachrome-ii-ritchie-roesch-164",
+  "name": "Kodachrome II",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 3,
+   "blue": -4
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-165",
+  "slug": "kodachrome-monochrome-ritchie-roesch-165",
+  "name": "Kodachrome Monochrome",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 9
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": -2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-166",
+  "slug": "kodachrome-vintage-ritchie-roesch-166",
+  "name": "Kodachrome Vintage",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": -4
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": -2,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-167",
+  "slug": "kodacolor-ritchie-roesch-167",
+  "name": "Kodacolor",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 6300,
+   "red": -1,
+   "blue": -4
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-168",
+  "slug": "kodacolor-ii-126-ritchie-roesch-168",
+  "name": "Kodacolor II 126",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 6300,
+   "red": 6,
+   "blue": 3
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 3,
+  "color": -4,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-169",
+  "slug": "kodacolor-ii-160-ritchie-roesch-169",
+  "name": "Kodacolor II 160",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 6300,
+   "red": 6,
+   "blue": 3
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 3,
+  "color": -4,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-170",
+  "slug": "kodacolor-s-shore-ritchie-roesch-170",
+  "name": "Kodacolor S. Shore",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 6300,
+   "red": -1,
+   "blue": -4
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-119",
+  "slug": "kodak-ektar-100-piotr-skrzypek-119",
+  "name": "Kodak Ektar 100",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 5900,
+   "red": -1,
+   "blue": 3
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-32",
+  "slug": "kodak-ektar-100-ritchie-roesch-32",
+  "name": "Kodak Ektar 100",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 6050,
+   "red": 3,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": -2,
+  "color": 4,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 3,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-171",
+  "slug": "kodak-ektar-100-ritchie-roesch-171",
+  "name": "Kodak Ektar 100",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 3,
+   "blue": -2
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-120",
+  "slug": "kodak-gold-200-piotr-skrzypek-120",
+  "name": "Kodak Gold 200",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "fluorescent-1",
+   "red": 4,
+   "blue": -3
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": -1,
+  "color": 1,
+  "sharpness": -2,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-172",
+  "slug": "kodak-gold-200-ritchie-roesch-172",
+  "name": "Kodak Gold 200",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 4,
+   "blue": -5
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-39",
+  "slug": "kodak-panatomic-best-light-photo-39",
+  "name": "Kodak Panatomic",
+  "creator": "Best Light Photo",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-ye",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 3,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 2,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-121",
+  "slug": "kodak-portra-160-piotr-skrzypek-121",
+  "name": "Kodak Portra 160",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "fluorescent-1",
+   "red": -1,
+   "blue": -1
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": -2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-173",
+  "slug": "kodak-portra-160-ritchie-roesch-173",
+  "name": "Kodak Portra 160",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 4,
+   "blue": -5
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": -2,
+  "color": 1,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-174",
+  "slug": "kodak-portra-400-iii-ritchie-roesch-174",
+  "name": "Kodak Portra 400 (III)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": -5
+  },
+  "dynamicRange": "DR400",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-175",
+  "slug": "kodak-portra-400-iv-ritchie-roesch-175",
+  "name": "Kodak Portra 400 (IV)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 4,
+   "blue": -5
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-33",
+  "slug": "kodak-portra-400-new-ritchie-roesch-33",
+  "name": "Kodak Portra 400 (New)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 3,
+   "blue": -5
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": -2,
+  "color": 2,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 2,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-34",
+  "slug": "kodak-tri-x-400-ritchie-roesch-34",
+  "name": "Kodak Tri-X 400",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 9,
+   "blue": -9
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 4,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-20",
+  "slug": "kodak-ultramax-400-piotr-skrzypek-20",
+  "name": "Kodak Ultramax 400",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "custom",
+   "red": 1,
+   "blue": -2
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 1,
+  "color": 1,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-35",
+  "slug": "kodak-ultramax-400-ritchie-roesch-35",
+  "name": "Kodak Ultramax 400",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": -5
+  },
+  "dynamicRange": "auto",
+  "highlight": 1,
+  "shadow": 1,
+  "color": 4,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 3,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-176",
+  "slug": "kodak-vision3-250d-ritchie-roesch-176",
+  "name": "Kodak Vision3 250D",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "fluorescent-1",
+   "red": -3,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 3,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-21",
+  "slug": "kodak-vision3-500t-piotr-skrzypek-21",
+  "name": "Kodak Vision3 500T",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "incandescent",
+   "red": -7,
+   "blue": 4
+  },
+  "dynamicRange": "auto",
+  "highlight": 4,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-15",
+  "slug": "leica-m10-monochrome-mark-g-adams-15",
+  "name": "Leica M10 Monochrome",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-g",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 5600,
+   "red": -3,
+   "blue": 7
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 4,
+  "noiseReduction": 2,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-177",
+  "slug": "lomography-color-100-ritchie-roesch-177",
+  "name": "Lomography Color 100",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "shade",
+   "red": -3,
+   "blue": 7
+  },
+  "dynamicRange": "DR400",
+  "highlight": 1,
+  "shadow": 1,
+  "color": -3,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-83",
+  "slug": "martin-parr-kevin-mullins-83",
+  "name": "Martin Parr",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": 2,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-1",
+  "slug": "mc-curry-aleksander-t-eriksen-1",
+  "name": "Mc Curry",
+  "creator": "Aleksander T. Eriksen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 3,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": -2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-84",
+  "slug": "meyerowitz-kevin-mullins-84",
+  "name": "Meyerowitz",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 1,
+  "color": -2,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-16",
+  "slug": "monichrome-deep-extra-mark-g-adams-16",
+  "name": "Monichrome Deep Extra",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 4,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-96",
+  "slug": "monochrome-michael-tam-96",
+  "name": "Monochrome",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "monochrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-198",
+  "slug": "monochrome-r-veijo-matikainen-198",
+  "name": "Monochrome R",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-r",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-97",
+  "slug": "monochrome-sepia-michael-tam-97",
+  "name": "Monochrome Sepia",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "sepia",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "drp-strong",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": -4,
+  "noiseReduction": 4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-111",
+  "slug": "moriyama-peter-evans-111",
+  "name": "Moriyama",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-58",
+  "slug": "muted-gajan-balan-58",
+  "name": "Muted",
+  "creator": "Gajan Balan",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-64",
+  "slug": "muted-color-helen-fennell-64",
+  "name": "Muted Color",
+  "creator": "Helen Fennell",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 2,
+  "shadow": 0,
+  "color": -2,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-85",
+  "slug": "night-kevin-mullins-85",
+  "name": "Night",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-ye",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-59",
+  "slug": "oh-sh-t-gajan-balan-59",
+  "name": "Oh Sh*t",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": -2,
+   "blue": 1
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": -1,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-199",
+  "slug": "p160-veijo-matikainen-199",
+  "name": "P160",
+  "creator": "Veijo Matikainen",
+  "designedFor": 4,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 6,
+   "blue": -3
+  },
+  "dynamicRange": "DR200",
+  "highlight": -2,
+  "shadow": -1,
+  "color": -3,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-86",
+  "slug": "padilla-kevin-mullins-86",
+  "name": "Padilla",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-r",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-178",
+  "slug": "polaroid-ritchie-roesch-178",
+  "name": "Polaroid",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 5,
+   "blue": -5
+  },
+  "dynamicRange": "DR400",
+  "highlight": 4,
+  "shadow": -2,
+  "color": -2,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-179",
+  "slug": "polaroid-film-ritchie-roesch-179",
+  "name": "Polaroid Film",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "shade",
+   "red": 4,
+   "blue": 6
+  },
+  "dynamicRange": "DR100",
+  "highlight": 4,
+  "shadow": 4,
+  "color": -3,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-107",
+  "slug": "portra-400-nz-digital-107",
+  "name": "Portra 400",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 1,
+  "color": -2,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-60",
+  "slug": "portrait-gajan-balan-60",
+  "name": "Portrait",
+  "creator": "Gajan Balan",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 2,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-87",
+  "slug": "portrait-kevin-mullins-87",
+  "name": "Portrait",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-g",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-122",
+  "slug": "pro-400h-piotr-skrzypek-122",
+  "name": "Pro 400H",
+  "creator": "Piotr Skrzypek",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": -3
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 0,
+  "color": 1,
+  "sharpness": -1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "+1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-180",
+  "slug": "pro-neg-hi-ritchie-roesch-180",
+  "name": "Pro Neg HI",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": -1,
+  "color": 1,
+  "sharpness": 1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-98",
+  "slug": "pro-neg-hich-i-michael-tam-98",
+  "name": "Pro Neg Hich I",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": -1
+  },
+  "dynamicRange": "drp-weak",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-99",
+  "slug": "pro-neg-hich-ii-michael-tam-99",
+  "name": "Pro Neg Hich II",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": -1
+  },
+  "dynamicRange": "drp-weak",
+  "highlight": 0,
+  "shadow": 0,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-200",
+  "slug": "pro-neg-high-veijo-matikainen-200",
+  "name": "Pro Neg High",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-112",
+  "slug": "pro-neg-laroque-peter-evans-112",
+  "name": "Pro Neg LaRoque",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": -2,
+  "color": -1,
+  "sharpness": -4,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-72",
+  "slug": "pro-port-jamie-chance-72",
+  "name": "Pro Port",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 2,
+  "color": -3,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-100",
+  "slug": "provia-michael-tam-100",
+  "name": "Provia",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "drp-weak",
+  "highlight": 0,
+  "shadow": 0,
+  "color": -1,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-17",
+  "slug": "provia-natural-mark-g-adams-17",
+  "name": "Provia Natural",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 1,
+  "color": -4,
+  "sharpness": 4,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-113",
+  "slug": "provia-sternfeld-peter-evans-113",
+  "name": "Provia Sternfeld",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": -1,
+  "color": -3,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-181",
+  "slug": "redscale-ritchie-roesch-181",
+  "name": "Redscale",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 10000,
+   "red": 9,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-2",
+  "slug": "saul-leiter-astia-aleksander-t-eriksen-2",
+  "name": "Saul Leiter (Astia)",
+  "creator": "Aleksander T. Eriksen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 4200,
+   "red": 7,
+   "blue": -7
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-3",
+  "slug": "saul-leiter-kodachrome-aleksander-t-eriksen-3",
+  "name": "Saul Leiter (Kodachrome)",
+  "creator": "Aleksander T. Eriksen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 7,
+   "blue": -7
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": -1,
+  "color": -4,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-4",
+  "slug": "saul-leiter-provia-aleksander-t-eriksen-4",
+  "name": "Saul Leiter (Provia)",
+  "creator": "Aleksander T. Eriksen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "provia",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 4200,
+   "red": 7,
+   "blue": -7
+  },
+  "dynamicRange": "DR100",
+  "highlight": -2,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-36",
+  "slug": "sepia-ritchie-roesch-36",
+  "name": "Sepia",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "sepia",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": 3,
+  "shadow": 3,
+  "color": 0,
+  "sharpness": -2,
+  "noiseReduction": -4,
+  "clarity": 2,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-80",
+  "slug": "soft-portrait-john-peltier-80",
+  "name": "Soft Portrait",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 0,
+  "color": -1,
+  "sharpness": -2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-182",
+  "slug": "split-tones-b-w-1-2-ritchie-roesch-182",
+  "name": "Split-Tones B&W 1/2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 6,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-183",
+  "slug": "split-tones-b-w-2-2-ritchie-roesch-183",
+  "name": "Split-Tones B&W 2/2",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 4,
+  "shadow": 4,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-88",
+  "slug": "street-kevin-mullins-88",
+  "name": "Street",
+  "creator": "Kevin Mullins",
+  "designedFor": 3,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 2,
+  "color": -1,
+  "sharpness": 1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-73",
+  "slug": "superia-800-jamie-chance-73",
+  "name": "Superia 800",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": -2,
+   "blue": -3
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-61",
+  "slug": "taste-rainbows-gajan-balan-61",
+  "name": "Taste Rainbows",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "daylight",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": 0,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-62",
+  "slug": "the-cinema-gajan-balan-62",
+  "name": "The Cinema",
+  "creator": "Gajan Balan",
+  "designedFor": 4,
+  "type": "color",
+  "film": "eterna",
+  "grain": {
+   "strength": "strong",
+   "size": "large"
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "weak",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR100",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-37",
+  "slug": "the-rockwell-ritchie-roesch-37",
+  "name": "The Rockwell",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "strong",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": -1
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": -1,
+  "color": 4,
+  "sharpness": 4,
+  "noiseReduction": -4,
+  "clarity": 5,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-81",
+  "slug": "travel-john-peltier-81",
+  "name": "Travel",
+  "creator": "John Peltier",
+  "designedFor": 3,
+  "type": "color",
+  "film": "astia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 1,
+  "color": 0,
+  "sharpness": -2,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-91",
+  "slug": "tri-x-luis-costa-91",
+  "name": "Tri-X",
+  "creator": "Luis Costa",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros-r",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-108",
+  "slug": "tri-x-nz-digital-108",
+  "name": "Tri-X",
+  "creator": "NZ Digital",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "monochrome-r",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 2,
+  "color": 0,
+  "sharpness": 1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-184",
+  "slug": "tri-x-push-process-ritchie-roesch-184",
+  "name": "Tri-X Push Process",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR200",
+  "highlight": 3,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-185",
+  "slug": "urban-vintage-chrome-ritchie-roesch-185",
+  "name": "Urban Vintage Chrome",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "classic-chrome",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "kelvin",
+   "kelvin": 4300,
+   "red": -1,
+   "blue": -3
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": 2,
+  "color": -4,
+  "sharpness": 0,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-101",
+  "slug": "velvia-michael-tam-101",
+  "name": "Velvia",
+  "creator": "Michael Tam",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "weak",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 2,
+   "blue": 0
+  },
+  "dynamicRange": "drp-strong",
+  "highlight": 0,
+  "shadow": 0,
+  "color": -4,
+  "sharpness": 0,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-201",
+  "slug": "velvia-veijo-matikainen-201",
+  "name": "Velvia",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -1
+  },
+  "dynamicRange": "DR100",
+  "highlight": 0,
+  "shadow": -1,
+  "color": 2,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-186",
+  "slug": "velvia-iii-ritchie-roesch-186",
+  "name": "Velvia (III)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": -1
+  },
+  "dynamicRange": "DR200",
+  "highlight": -1,
+  "shadow": 0,
+  "color": 2,
+  "sharpness": 2,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-187",
+  "slug": "velvia-iv-ritchie-roesch-187",
+  "name": "Velvia (IV)",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "strong",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": -1
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 1,
+  "color": 3,
+  "sharpness": 2,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "-1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-114",
+  "slug": "velvia-bulmer-peter-evans-114",
+  "name": "Velvia Bulmer",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": 2,
+  "color": -2,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-18",
+  "slug": "velvia-dark-colour-mark-g-adams-18",
+  "name": "Velvia Dark & Colour",
+  "creator": "Mark G. Adams",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "DR400",
+  "highlight": -2,
+  "shadow": 4,
+  "color": 0,
+  "sharpness": 4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-202",
+  "slug": "velvia-fujipro-color-cast-veijo-matikainen-202",
+  "name": "Velvia Fujipro Color Cast",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -2,
+   "blue": -3
+  },
+  "dynamicRange": "DR400",
+  "highlight": -2,
+  "shadow": -1,
+  "color": -4,
+  "sharpness": -2,
+  "noiseReduction": 4,
+  "clarity": 0,
+  "exposure": "+2/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-74",
+  "slug": "velvia-ls-jamie-chance-74",
+  "name": "Velvia LS",
+  "creator": "Jamie Chance",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 1,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": 2,
+  "noiseReduction": -1,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-43",
+  "slug": "velvia-travel-broketographers-43",
+  "name": "Velvia Travel",
+  "creator": "Broketographers",
+  "designedFor": 4,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": 0,
+  "shadow": 3,
+  "color": 1,
+  "sharpness": 1,
+  "noiseReduction": -2,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-65",
+  "slug": "vibrant-color-helen-fennell-65",
+  "name": "Vibrant Color",
+  "creator": "Helen Fennell",
+  "designedFor": 3,
+  "type": "color",
+  "film": "velvia",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -1,
+  "shadow": 2,
+  "color": 2,
+  "sharpness": 1,
+  "noiseReduction": 0,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-203",
+  "slug": "vintagek-veijo-matikainen-203",
+  "name": "VintageK",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 3,
+   "blue": -2
+  },
+  "dynamicRange": "DR100",
+  "highlight": 1,
+  "shadow": 0,
+  "color": -4,
+  "sharpness": -4,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-204",
+  "slug": "vision-film-500-daylight-veijo-matikainen-204",
+  "name": "Vision Film 500 Daylight",
+  "creator": "Veijo Matikainen",
+  "designedFor": 3,
+  "type": "color",
+  "film": "pro-neg-hi",
+  "grain": {
+   "strength": "weak",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": -3
+  },
+  "dynamicRange": "DR200",
+  "highlight": 0,
+  "shadow": -2,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-188",
+  "slug": "warm-contrast-ritchie-roesch-188",
+  "name": "Warm Contrast",
+  "creator": "Ritchie Roesch",
+  "designedFor": 4,
+  "type": "color",
+  "film": "pro-neg-std",
+  "grain": {
+   "strength": "strong",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": -2,
+   "blue": -4
+  },
+  "dynamicRange": "DR200",
+  "highlight": 1,
+  "shadow": 3,
+  "color": 4,
+  "sharpness": 1,
+  "noiseReduction": -4,
+  "clarity": 0,
+  "exposure": "+1/3",
+  "source": "open-fuji-recipes"
+ },
+ {
+  "id": "ofr-115",
+  "slug": "winogrand-peter-evans-115",
+  "name": "Winogrand",
+  "creator": "Peter Evans",
+  "designedFor": 3,
+  "type": "bw",
+  "film": "acros",
+  "grain": {
+   "strength": "off",
+   "size": null
+  },
+  "colorChrome": "off",
+  "colorChromeBlue": "off",
+  "whiteBalance": {
+   "mode": "auto",
+   "red": 0,
+   "blue": 0
+  },
+  "dynamicRange": "auto",
+  "highlight": -2,
+  "shadow": -2,
+  "color": 0,
+  "sharpness": -1,
+  "noiseReduction": -3,
+  "clarity": 0,
+  "exposure": "0",
+  "source": "open-fuji-recipes"
+ }
+]
