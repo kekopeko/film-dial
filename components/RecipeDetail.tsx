@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, ViewTransition } from 'react';
 import { FILM_CODES, FILMS, inkOn } from '@/data/films';
 import { SCENES } from '@/data/scenes';
 import { checkCompat } from '@/lib/compat';
@@ -41,7 +41,7 @@ export function RecipeDetail({ recipe: r }: { recipe: Recipe }) {
   return (
     <main className="detail" style={style}>
       <nav className="detail-top">
-        <Link href="/" className="back">
+        <Link href="/" className="back" transitionTypes={['nav-back']}>
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
             <path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
           </svg>
@@ -51,6 +51,7 @@ export function RecipeDetail({ recipe: r }: { recipe: Recipe }) {
       </nav>
 
       {/* Front panel */}
+      <ViewTransition name={`box-${r.slug}`} share="morph" default="none">
       <header className="front">
         <div className="front-top">
           <span className="front-code" aria-hidden="true">{FILM_CODES[r.film]}</span>
@@ -70,6 +71,7 @@ export function RecipeDetail({ recipe: r }: { recipe: Recipe }) {
           )}
         </div>
       </header>
+      </ViewTransition>
 
       {/* Preview panel */}
       <section className="panel look" aria-labelledby="look-title">
@@ -89,6 +91,7 @@ export function RecipeDetail({ recipe: r }: { recipe: Recipe }) {
             scene={scene}
             width={900}
             original={original}
+            compare
             className="slide-img"
             label={`Simulated preview of ${r.name} on the ${scene.name.toLowerCase()}`}
           />

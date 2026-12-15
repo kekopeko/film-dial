@@ -317,8 +317,6 @@ input, textarea, select { font: inherit; font-size: 16px; }
   color: var(--ink);
 }
 .sheet::backdrop { background: rgb(0 0 0 / 0.5); }
-.sheet[open] { animation: sheet-in 240ms var(--ease-out); }
-@keyframes sheet-in { from { transform: translateY(28px); opacity: 0; } }
 @media (min-width: 640px) { .sheet { margin: auto; border: var(--rule) solid var(--ink); border-top-width: 6px; } }
 .sheet-inner {
   padding: 18px var(--gutter) calc(24px + env(safe-area-inset-bottom, 0px));
@@ -495,6 +493,99 @@ input, textarea, select { font: inherit; font-size: 16px; }
 .prose p + p { margin-top: 12px; }
 .prose .fine { margin-top: 32px; color: var(--muted); font-size: 0.85rem; }
 
+/* ---------- Motion ----------
+ * Every movement answers something the person did. Entrances use a strong ease-out,
+ * on-screen moves use ease-in-out, and nothing UI-sized runs past 300ms.
+ */
+:root {
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Press feedback and state changes on controls */
+.segmented button, .toggle, .tab, .scene-picker button, .camera-option, .compare {
+  transition: background-color 150ms ease, color 150ms ease, transform 120ms var(--ease-out);
+}
+.segmented button:active, .toggle:active, .tab:active, .scene-picker button:active, .compare:active { transform: scale(0.97); }
+
+/* Camera sheet: slides up from the bottom edge, leaves the same way and a little faster */
+.sheet {
+  transform: translateY(100%);
+  transition:
+    transform 200ms var(--ease-out),
+    overlay 200ms allow-discrete,
+    display 200ms allow-discrete;
+}
+.sheet[open] { transform: translateY(0); transition-duration: 300ms; transition-timing-function: var(--ease-drawer); }
+@starting-style { .sheet[open] { transform: translateY(100%); } }
+.sheet::backdrop {
+  background: rgb(0 0 0 / 0);
+  transition: background-color 200ms ease, overlay 200ms allow-discrete, display 200ms allow-discrete;
+}
+.sheet[open]::backdrop { background: rgb(0 0 0 / 0.5); }
+@starting-style { .sheet[open]::backdrop { background: rgb(0 0 0 / 0); } }
+@media (min-width: 640px) {
+  .sheet { transform: translateY(16px); opacity: 0; transition-property: transform, opacity, overlay, display; }
+  .sheet[open] { transform: none; opacity: 1; }
+  @starting-style { .sheet[open] { transform: translateY(16px); opacity: 0; } }
+}
+
+/* Favorite: a short pop when tapped on */
+.star.is-popped svg { animation: star-pop 320ms var(--ease-out); }
+@keyframes star-pop {
+  0% { transform: scale(0.7); }
+  55% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+/* Dial it in: the tick draws itself, the row line crosses out */
+.setting-check path { stroke-dasharray: 16; stroke-dashoffset: 16; transition: stroke-dashoffset 180ms var(--ease-out); }
+.setting[aria-pressed='true'] .setting-check path { stroke-dashoffset: 0; }
+.setting-check { transition: background-color 150ms ease, transform 140ms var(--ease-out); }
+.setting[aria-pressed='true'] .setting-label,
+.setting[aria-pressed='true'] .setting-value { text-decoration: none; }
+.setting-label, .setting-value {
+  background: linear-gradient(currentColor, currentColor) no-repeat 0 55% / 0% 2px;
+  transition: background-size 220ms var(--ease-out), opacity 220ms ease;
+}
+.setting[aria-pressed='true'] .setting-label,
+.setting[aria-pressed='true'] .setting-value { background-size: 100% 2px; }
+
+/* Previews fade in once simulated instead of popping; holding "original" crossfades */
+.preview { position: relative; display: block; line-height: 0; }
+.preview canvas { display: block; width: 100%; height: auto; }
+.preview-sim { opacity: 0; transition: opacity 200ms ease; }
+.preview.is-ready .preview-sim { opacity: 1; }
+.preview-orig { position: absolute; inset: 0; opacity: 0; transition: opacity 150ms ease; }
+.preview.is-ready.show-original .preview-orig { opacity: 1; }
+.preview.is-ready.show-original .preview-sim { opacity: 0; transition-duration: 150ms; }
+
+/* Revealed list of recipes the camera can't shoot */
+.shelf-blocked { transition: opacity 200ms ease, transform 200ms var(--ease-out); }
+@starting-style { .shelf-blocked { opacity: 0; transform: translateY(8px); } }
+
+/* ---------- Page transitions (View Transitions API, via React <ViewTransition>) ---------- */
+
+/* The box face grows into the recipe's front panel, and folds back on return. */
+::view-transition-group(.morph) { animation-duration: 300ms; animation-timing-function: var(--ease-in-out); }
+::view-transition-image-pair(.morph) { animation-name: morph-blur; }
+/* The box's contents swap early so text doesn't stretch while the color block grows. */
+::view-transition-old(.morph) { animation-duration: 110ms; }
+::view-transition-new(.morph) { animation-duration: 200ms; animation-delay: 100ms; animation-fill-mode: both; }
+@keyframes morph-blur { 40% { filter: blur(2px); } }
+
+/* Going deeper slides left, going back slides right. */
+::view-transition-old(.nav-forward) { --slide: -40px; animation: 140ms ease both vt-fade reverse, 300ms var(--ease-in-out) both vt-slide reverse; }
+::view-transition-new(.nav-forward) { --slide: 40px; animation: 200ms var(--ease-out) 100ms both vt-fade, 300ms var(--ease-in-out) both vt-slide; }
+::view-transition-old(.nav-back) { --slide: 40px; animation: 140ms ease both vt-fade reverse, 300ms var(--ease-in-out) both vt-slide reverse; }
+::view-transition-new(.nav-back) { --slide: -40px; animation: 200ms var(--ease-out) 100ms both vt-fade, 300ms var(--ease-in-out) both vt-slide; }
+@keyframes vt-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes vt-slide { from { transform: translateX(var(--slide)); } to { transform: translateX(0); } }
+
+/* Reduced motion: keep fades that explain what changed, drop movement. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  *, *::before, *::after { transition-property: opacity, background-color, color, background-size !important; }
+  .star.is-popped svg { animation: none; }
+  .sheet, .sheet[open] { transform: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

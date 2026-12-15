@@ -42,11 +42,13 @@ type Props = {
   width: number;
   /** Show the untouched image while true */
   original?: boolean;
+  /** Render the untouched image too, so `original` can crossfade to it */
+  compare?: boolean;
   className?: string;
   label: string;
 };
 
-export function Preview({ recipe, scene, width, original = false, className, label }: Props) {
+export function Preview({ recipe, scene, width, original = false, compare = false, className, label }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
   const [visible, setVisible] = useState(false);
   const [frames, setFrames] = useState<{ src: ImageData; out: ImageData } | null>(null);
@@ -82,23 +84,26 @@ export function Preview({ recipe, scene, width, original = false, className, lab
     };
   }, [visible, scene, width, recipe]);
 
-  useEffect(() => {
-    const c = ref.current;
-    if (!c || !frames) return;
-    const img = original ? frames.src : frames.out;
-    c.width = img.width;
-    c.height = img.height;
-    c.getContext('2d')!.putImageData(img, 0, 0);
-  }, [frames, original]);
+  const origRef = useRef<HTMLCanvasElement>(null);
 
+  useEffect(() => {
+    if (!frames) return;
+    const paint = (c: HTMLCanvasElement | null, img: ImageData) => {
+      if (!c) return;
+      c.width = img.width;
+      c.height = img.height;
+      c.getContext('2d')!.putImageData(img, 0, 0);
+    };
+    paint(ref.current, frames.out);
+    if (compare) paint(origRef.current, frames.src);
+  }, [frames, compare]);
+
+  const h = Math.round(width * (2 / 3));
+  // The original sits underneath; the simulated look fades over it, so comparing is a crossfade.
   return (
-    <canvas
-      ref={ref}
-      className={className}
-      role="img"
-      aria-label={label}
-      width={width}
-      height={Math.round(width * (2 / 3))}
-    />
+    <span className={`preview ${frames ? 'is-ready' : ''} ${original ? 'show-original' : ''} ${className ?? ''}`} role="img" aria-label={label}>
+      {compare && <canvas ref={origRef} className="preview-orig" width={width} height={h} aria-hidden="true" />}
+      <canvas ref={ref} className="preview-sim" width={width} height={h} aria-hidden="true" />
+    </span>
   );
 }

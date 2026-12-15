@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { PageTransition } from '@/components/PageTransition';
 
 export const metadata: Metadata = { title: 'About' };
 
 export default function About() {
   return (
+    <PageTransition>
     <main className="prose">
-      <Link href="/" className="back">
+      <Link href="/" className="back" transitionTypes={['nav-back']}>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
           <path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
@@ -40,5 +42,6 @@ export default function About() {
       </p>
       <p className="fine">Not affiliated with or endorsed by FUJIFILM Corporation. Film simulation names are trademarks of their owners.</p>
     </main>
+    </PageTransition>
   );
 }

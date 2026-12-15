@@ -1,18 +1,22 @@
 'use client';
 
+import { useState } from 'react';
 import { usePrefs } from './Prefs';
 
 export function StarButton({ slug, name, className = 'star' }: { slug: string; name: string; className?: string }) {
   const { favorites, toggleFavorite } = usePrefs();
   const on = favorites.has(slug);
+  // Only pop when the person taps it, not when a saved recipe renders.
+  const [popped, setPopped] = useState(false);
   return (
     <button
-      className={className}
+      className={`${className}${popped && on ? ' is-popped' : ''}`}
       aria-pressed={on}
       aria-label={on ? `Remove ${name} from favorites` : `Add ${name} to favorites`}
       onClick={(e) => {
         e.preventDefault();
         e.stopPropagation();
+        setPopped(!on);
         toggleFavorite(slug);
       }}
     >

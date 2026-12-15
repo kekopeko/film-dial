@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import recipesJson from '@/data/recipes.json';
 import { FILMS } from '@/data/films';
 import { RecipeDetail } from '@/components/RecipeDetail';
+import { PageTransition } from '@/components/PageTransition';
 import type { Recipe } from '@/lib/types';
 
 const RECIPES = recipesJson as Recipe[];
@@ -27,5 +28,9 @@ export default async function RecipePage({ params }: { params: Promise<{ slug: s
   const { slug } = await params;
   const r = RECIPES.find((x) => x.slug === slug);
   if (!r) notFound();
-  return <RecipeDetail recipe={r} />;
+  return (
+    <PageTransition>
+      <RecipeDetail recipe={r} />
+    </PageTransition>
+  );
 }

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useMemo, useState, ViewTransition } from 'react';
 import recipesJson from '@/data/recipes.json';
 import { FILM_CODES, FILM_FAMILIES, FILMS, inkOn } from '@/data/films';
 import { SCENES } from '@/data/scenes';
@@ -147,11 +147,13 @@ function BoxRow({ r, c }: { r: Recipe; c: Compat }) {
   const film = FILMS[r.film];
   return (
     <li className={`box-row status-${c.status}`} style={{ ['--film' as string]: film.color, ['--film-ink' as string]: inkOn(film.color) }}>
-      <div className="box-face">
-        <span className="box-code" aria-hidden="true">{FILM_CODES[r.film]}</span>
-        <StarButton slug={r.slug} name={r.name} className="star star-face" />
-      </div>
-      <Link href={`/recipe/${r.slug}`} className="box-side">
+      <ViewTransition name={`box-${r.slug}`} share="morph" default="none">
+        <div className="box-face">
+          <span className="box-code" aria-hidden="true">{FILM_CODES[r.film]}</span>
+          <StarButton slug={r.slug} name={r.name} className="star star-face" />
+        </div>
+      </ViewTransition>
+      <Link href={`/recipe/${r.slug}`} className="box-side" transitionTypes={['nav-forward']}>
         <span className="box-row-name">{r.name}</span>
         <span className="box-row-by">{film.name}, by {r.creator}</span>
         <span className="box-row-spec">
@@ -160,7 +162,7 @@ function BoxRow({ r, c }: { r: Recipe; c: Compat }) {
         {c.status === 'tweak' && <span className="note note-tweak">Needs a small tweak</span>}
         {c.status === 'no' && <span className="note note-no">{c.blockers[0]}</span>}
       </Link>
-      <Link href={`/recipe/${r.slug}`} className="mount" tabIndex={-1} aria-hidden="true">
+      <Link href={`/recipe/${r.slug}`} className="mount" tabIndex={-1} aria-hidden="true" transitionTypes={['nav-forward']}>
         <Preview recipe={r} scene={SCENES[0]} width={180} className="mount-img" label="" />
       </Link>
     </li>
